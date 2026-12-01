@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="240" viewBox="0 0 820 240">
+  <rect width="820" height="240" fill="#f8fafc" rx="8"/>
+  <text x="410" y="28" font-family="Segoe UI, Arial" font-size="15" font-weight="bold" fill="#14365d" text-anchor="middle">Voice Agent Intent &amp; Cost Router — Real-Time CPaaS Flow</text>
+  <rect x="25" y="75" width="150" height="80" rx="8" fill="#14365d"/>
+  <text x="100" y="108" font-family="Segoe UI, Arial" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">SIP / ASR Turn</text>
+  <text x="100" y="128" font-family="Segoe UI, Arial" font-size="11" fill="#cbd5e1" text-anchor="middle">POST /v1/route</text>
+  <line x1="175" y1="115" x2="215" y2="115" stroke="#475569" stroke-width="2"/>
+  <rect x="215" y="65" width="210" height="100" rx="8" fill="#0f766e"/>
+  <text x="320" y="98" font-family="Segoe UI, Arial" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">TF-IDF + Softmax Router</text>
+  <text x="320" y="118" font-family="Segoe UI, Arial" font-size="10" fill="#ccfbf1" text-anchor="middle">0.089ms P95 Latency</text>
+  <text x="320" y="135" font-family="Segoe UI, Arial" font-size="10" fill="#ccfbf1" text-anchor="middle">Confidence Fallback Gate</text>
+  <line x1="425" y1="115" x2="465" y2="115" stroke="#475569" stroke-width="2"/>
+  <rect x="465" y="45" width="325" height="150" rx="8" fill="#334155"/>
+  <text x="627" y="70" font-family="Segoe UI, Arial" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">Target Execution Tiers</text>
+  <text x="627" y="94" font-family="Segoe UI, Arial" font-size="11" fill="#a7f3d0" text-anchor="middle">Tier-0: Deterministic IVR ($0.05 / 1K)</text>
+  <text x="627" y="116" font-family="Segoe UI, Arial" font-size="11" fill="#bae6fd" text-anchor="middle">Tier-1: Fast SLM + CRM / RAG ($0.45-$0.80)</text>
+  <text x="627" y="138" font-family="Segoe UI, Arial" font-size="11" fill="#fde68a" text-anchor="middle">Tier-2: Frontier Reasoning LLM ($4.50 / 1K)</text>
+  <text x="627" y="160" font-family="Segoe UI, Arial" font-size="11" fill="#fecaca" text-anchor="middle">Tier-3: Live Human Escalation</text>
+</svg>

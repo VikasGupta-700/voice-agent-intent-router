@@ -1,5 +1,6 @@
 # 🎙️ Voice Agent Intent & Cost Router
 
+[![CI](https://github.com/VikasGupta-700/voice-agent-intent-router/actions/workflows/ci.yml/badge.svg)](https://github.com/VikasGupta-700/voice-agent-intent-router/actions/workflows/ci.yml)
 [![Hugging Face Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-voice--agent--intent--router-FFD21E?style=flat-square)](https://huggingface.co/VikasGupta700/voice-agent-intent-router)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Dataset-voice--agent--intent--eval-FFD21E?style=flat-square)](https://huggingface.co/datasets/VikasGupta700/voice-agent-intent-eval)
 
@@ -8,6 +9,8 @@ A sub-millisecond **Intent & LLM Tier Router** built for real-time **Voice AI / 
 ---
 
 ## Routing Tiers
+
+![Architecture](docs/architecture.svg)
 
 | Intent Class | Target Execution Tier | Est. Cost / 1K Turns |
 | :--- | :--- | :--- |
