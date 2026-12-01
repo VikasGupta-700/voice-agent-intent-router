@@ -1,0 +1,250 @@
+{"id": "utt-197", "text": "Compare regulatory liability clauses for omnibus contract under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-225", "text": "Connect me to a human supervisor regarding KYC verification right now", "intent": "human_escalation"}
+{"id": "utt-044", "text": "Is merchant onboarding available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-170", "text": "My claim for cloud telephony was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-157", "text": "Compare regulatory liability clauses for omnibus contract under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-237", "text": "I want to speak with a senior manager about omnibus contract immediately", "intent": "human_escalation"}
+{"id": "utt-081", "text": "Update my callback phone number on health insurance account", "intent": "crm_lookup"}
+{"id": "utt-032", "text": "Where can I find the office address for enterprise SIP trunk?", "intent": "faq_deterministic"}
+{"id": "utt-172", "text": "Compare regulatory liability clauses for enterprise SIP trunk under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-154", "text": "Evaluate root cause of intermittent packet loss affecting merchant onboarding", "intent": "complex_dispute"}
+{"id": "utt-212", "text": "I want to speak with a senior manager about enterprise SIP trunk immediately", "intent": "human_escalation"}
+{"id": "utt-083", "text": "Verify my assigned account manager for auto policy", "intent": "crm_lookup"}
+{"id": "utt-223", "text": "Escalate my call to a live representative for auto policy", "intent": "human_escalation"}
+{"id": "utt-112", "text": "Does our enterprise SLA cover enterprise SIP trunk downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-060", "text": "Check the status of my open ticket regarding cloud telephony", "intent": "crm_lookup"}
+{"id": "utt-248", "text": "Escalate my call to a live representative for claims processing", "intent": "human_escalation"}
+{"id": "utt-190", "text": "My claim for cloud telephony was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-049", "text": "Is regional support available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-249", "text": "Put me through to a human agent for regional support", "intent": "human_escalation"}
+{"id": "utt-235", "text": "Connect me to a human supervisor regarding KYC verification right now", "intent": "human_escalation"}
+{"id": "utt-132", "text": "Does our enterprise SLA cover enterprise SIP trunk downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-086", "text": "Update my callback phone number on billing portal account", "intent": "crm_lookup"}
+{"id": "utt-008", "text": "What is the toll-free helpline number for claims processing?", "intent": "faq_deterministic"}
+{"id": "utt-025", "text": "What are your customer support hours for KYC verification?", "intent": "faq_deterministic"}
+{"id": "utt-059", "text": "Sync my recent call disposition to regional support CRM", "intent": "crm_lookup"}
+{"id": "utt-037", "text": "Where can I find the office address for omnibus contract?", "intent": "faq_deterministic"}
+{"id": "utt-106", "text": "What compliance documents are required for billing portal?", "intent": "rag_policy_qa"}
+{"id": "utt-213", "text": "Escalate my call to a live representative for auto policy", "intent": "human_escalation"}
+{"id": "utt-002", "text": "Where can I find the office address for enterprise SIP trunk?", "intent": "faq_deterministic"}
+{"id": "utt-041", "text": "How do I reset my PIN for health insurance?", "intent": "faq_deterministic"}
+{"id": "utt-204", "text": "Put me through to a human agent for merchant onboarding", "intent": "human_escalation"}
+{"id": "utt-184", "text": "Evaluate root cause of intermittent packet loss affecting merchant onboarding", "intent": "complex_dispute"}
+{"id": "utt-091", "text": "Update my callback phone number on health insurance account", "intent": "crm_lookup"}
+{"id": "utt-120", "text": "Explain the deductible and coverage rules for cloud telephony", "intent": "rag_policy_qa"}
+{"id": "utt-153", "text": "Reconcile conflicting billing adjustments on auto policy over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-194", "text": "Evaluate root cause of intermittent packet loss affecting merchant onboarding", "intent": "complex_dispute"}
+{"id": "utt-218", "text": "Escalate my call to a live representative for claims processing", "intent": "human_escalation"}
+{"id": "utt-099", "text": "Sync my recent call disposition to regional support CRM", "intent": "crm_lookup"}
+{"id": "utt-192", "text": "Compare regulatory liability clauses for enterprise SIP trunk under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-168", "text": "Reconcile conflicting billing adjustments on claims processing over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-077", "text": "Look up my latest invoice and payment date for omnibus contract", "intent": "crm_lookup"}
+{"id": "utt-133", "text": "Summarize the renewal terms in the auto policy policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-115", "text": "Explain the deductible and coverage rules for KYC verification", "intent": "rag_policy_qa"}
+{"id": "utt-196", "text": "Investigate why billing portal failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-066", "text": "Update my callback phone number on billing portal account", "intent": "crm_lookup"}
+{"id": "utt-177", "text": "Compare regulatory liability clauses for omnibus contract under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-103", "text": "Summarize the renewal terms in the auto policy policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-039", "text": "Is regional support available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-100", "text": "Explain the deductible and coverage rules for cloud telephony", "intent": "rag_policy_qa"}
+{"id": "utt-234", "text": "Put me through to a human agent for merchant onboarding", "intent": "human_escalation"}
+{"id": "utt-208", "text": "Escalate my call to a live representative for claims processing", "intent": "human_escalation"}
+{"id": "utt-233", "text": "Escalate my call to a live representative for auto policy", "intent": "human_escalation"}
+{"id": "utt-085", "text": "Check the status of my open ticket regarding KYC verification", "intent": "crm_lookup"}
+{"id": "utt-175", "text": "My claim for KYC verification was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-207", "text": "I want to speak with a senior manager about omnibus contract immediately", "intent": "human_escalation"}
+{"id": "utt-003", "text": "What is the toll-free helpline number for auto policy?", "intent": "faq_deterministic"}
+{"id": "utt-162", "text": "Compare regulatory liability clauses for enterprise SIP trunk under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-113", "text": "Summarize the renewal terms in the auto policy policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-064", "text": "Sync my recent call disposition to merchant onboarding CRM", "intent": "crm_lookup"}
+{"id": "utt-096", "text": "Update my callback phone number on billing portal account", "intent": "crm_lookup"}
+{"id": "utt-028", "text": "What is the toll-free helpline number for claims processing?", "intent": "faq_deterministic"}
+{"id": "utt-067", "text": "Look up my latest invoice and payment date for omnibus contract", "intent": "crm_lookup"}
+{"id": "utt-004", "text": "Is merchant onboarding available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-191", "text": "Investigate why health insurance failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-145", "text": "Explain the deductible and coverage rules for KYC verification", "intent": "rag_policy_qa"}
+{"id": "utt-226", "text": "Transfer this call to a live specialist for billing portal", "intent": "human_escalation"}
+{"id": "utt-228", "text": "Escalate my call to a live representative for claims processing", "intent": "human_escalation"}
+{"id": "utt-013", "text": "What is the toll-free helpline number for auto policy?", "intent": "faq_deterministic"}
+{"id": "utt-105", "text": "Explain the deductible and coverage rules for KYC verification", "intent": "rag_policy_qa"}
+{"id": "utt-187", "text": "Compare regulatory liability clauses for omnibus contract under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-241", "text": "Transfer this call to a live specialist for health insurance", "intent": "human_escalation"}
+{"id": "utt-159", "text": "Evaluate root cause of intermittent packet loss affecting regional support", "intent": "complex_dispute"}
+{"id": "utt-071", "text": "Update my callback phone number on health insurance account", "intent": "crm_lookup"}
+{"id": "utt-058", "text": "Verify my assigned account manager for claims processing", "intent": "crm_lookup"}
+{"id": "utt-006", "text": "How do I reset my PIN for billing portal?", "intent": "faq_deterministic"}
+{"id": "utt-065", "text": "Check the status of my open ticket regarding KYC verification", "intent": "crm_lookup"}
+{"id": "utt-122", "text": "Does our enterprise SLA cover enterprise SIP trunk downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-040", "text": "What are your customer support hours for cloud telephony?", "intent": "faq_deterministic"}
+{"id": "utt-135", "text": "Explain the deductible and coverage rules for KYC verification", "intent": "rag_policy_qa"}
+{"id": "utt-201", "text": "Transfer this call to a live specialist for health insurance", "intent": "human_escalation"}
+{"id": "utt-047", "text": "Where can I find the office address for omnibus contract?", "intent": "faq_deterministic"}
+{"id": "utt-068", "text": "Verify my assigned account manager for claims processing", "intent": "crm_lookup"}
+{"id": "utt-102", "text": "Does our enterprise SLA cover enterprise SIP trunk downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-219", "text": "Put me through to a human agent for regional support", "intent": "human_escalation"}
+{"id": "utt-000", "text": "What are your customer support hours for cloud telephony?", "intent": "faq_deterministic"}
+{"id": "utt-123", "text": "Summarize the renewal terms in the auto policy policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-033", "text": "What is the toll-free helpline number for auto policy?", "intent": "faq_deterministic"}
+{"id": "utt-150", "text": "My claim for cloud telephony was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-075", "text": "Check the status of my open ticket regarding KYC verification", "intent": "crm_lookup"}
+{"id": "utt-171", "text": "Investigate why health insurance failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-001", "text": "How do I reset my PIN for health insurance?", "intent": "faq_deterministic"}
+{"id": "utt-239", "text": "Put me through to a human agent for regional support", "intent": "human_escalation"}
+{"id": "utt-084", "text": "Sync my recent call disposition to merchant onboarding CRM", "intent": "crm_lookup"}
+{"id": "utt-124", "text": "How does data residency apply to merchant onboarding?", "intent": "rag_policy_qa"}
+{"id": "utt-097", "text": "Look up my latest invoice and payment date for omnibus contract", "intent": "crm_lookup"}
+{"id": "utt-236", "text": "Transfer this call to a live specialist for billing portal", "intent": "human_escalation"}
+{"id": "utt-181", "text": "Investigate why health insurance failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-151", "text": "Investigate why health insurance failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-128", "text": "Summarize the renewal terms in the claims processing policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-193", "text": "Reconcile conflicting billing adjustments on auto policy over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-169", "text": "Evaluate root cause of intermittent packet loss affecting regional support", "intent": "complex_dispute"}
+{"id": "utt-045", "text": "What are your customer support hours for KYC verification?", "intent": "faq_deterministic"}
+{"id": "utt-053", "text": "Verify my assigned account manager for auto policy", "intent": "crm_lookup"}
+{"id": "utt-130", "text": "Explain the deductible and coverage rules for cloud telephony", "intent": "rag_policy_qa"}
+{"id": "utt-180", "text": "My claim for cloud telephony was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-110", "text": "Explain the deductible and coverage rules for cloud telephony", "intent": "rag_policy_qa"}
+{"id": "utt-055", "text": "Check the status of my open ticket regarding KYC verification", "intent": "crm_lookup"}
+{"id": "utt-104", "text": "How does data residency apply to merchant onboarding?", "intent": "rag_policy_qa"}
+{"id": "utt-200", "text": "Connect me to a human supervisor regarding cloud telephony right now", "intent": "human_escalation"}
+{"id": "utt-035", "text": "What are your customer support hours for KYC verification?", "intent": "faq_deterministic"}
+{"id": "utt-070", "text": "Check the status of my open ticket regarding cloud telephony", "intent": "crm_lookup"}
+{"id": "utt-051", "text": "Update my callback phone number on health insurance account", "intent": "crm_lookup"}
+{"id": "utt-220", "text": "Connect me to a human supervisor regarding cloud telephony right now", "intent": "human_escalation"}
+{"id": "utt-021", "text": "How do I reset my PIN for health insurance?", "intent": "faq_deterministic"}
+{"id": "utt-152", "text": "Compare regulatory liability clauses for enterprise SIP trunk under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-173", "text": "Reconcile conflicting billing adjustments on auto policy over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-231", "text": "Transfer this call to a live specialist for health insurance", "intent": "human_escalation"}
+{"id": "utt-117", "text": "Does our enterprise SLA cover omnibus contract downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-178", "text": "Reconcile conflicting billing adjustments on claims processing over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-050", "text": "Check the status of my open ticket regarding cloud telephony", "intent": "crm_lookup"}
+{"id": "utt-221", "text": "Transfer this call to a live specialist for health insurance", "intent": "human_escalation"}
+{"id": "utt-094", "text": "Sync my recent call disposition to merchant onboarding CRM", "intent": "crm_lookup"}
+{"id": "utt-139", "text": "How does data residency apply to regional support?", "intent": "rag_policy_qa"}
+{"id": "utt-205", "text": "Connect me to a human supervisor regarding KYC verification right now", "intent": "human_escalation"}
+{"id": "utt-167", "text": "Compare regulatory liability clauses for omnibus contract under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-027", "text": "Where can I find the office address for omnibus contract?", "intent": "faq_deterministic"}
+{"id": "utt-007", "text": "Where can I find the office address for omnibus contract?", "intent": "faq_deterministic"}
+{"id": "utt-245", "text": "Connect me to a human supervisor regarding KYC verification right now", "intent": "human_escalation"}
+{"id": "utt-029", "text": "Is regional support available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-043", "text": "What is the toll-free helpline number for auto policy?", "intent": "faq_deterministic"}
+{"id": "utt-090", "text": "Check the status of my open ticket regarding cloud telephony", "intent": "crm_lookup"}
+{"id": "utt-118", "text": "Summarize the renewal terms in the claims processing policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-005", "text": "What are your customer support hours for KYC verification?", "intent": "faq_deterministic"}
+{"id": "utt-088", "text": "Verify my assigned account manager for claims processing", "intent": "crm_lookup"}
+{"id": "utt-098", "text": "Verify my assigned account manager for claims processing", "intent": "crm_lookup"}
+{"id": "utt-072", "text": "Look up my latest invoice and payment date for enterprise SIP trunk", "intent": "crm_lookup"}
+{"id": "utt-164", "text": "Evaluate root cause of intermittent packet loss affecting merchant onboarding", "intent": "complex_dispute"}
+{"id": "utt-079", "text": "Sync my recent call disposition to regional support CRM", "intent": "crm_lookup"}
+{"id": "utt-186", "text": "Investigate why billing portal failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-188", "text": "Reconcile conflicting billing adjustments on claims processing over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-121", "text": "What compliance documents are required for health insurance?", "intent": "rag_policy_qa"}
+{"id": "utt-069", "text": "Sync my recent call disposition to regional support CRM", "intent": "crm_lookup"}
+{"id": "utt-227", "text": "I want to speak with a senior manager about omnibus contract immediately", "intent": "human_escalation"}
+{"id": "utt-229", "text": "Put me through to a human agent for regional support", "intent": "human_escalation"}
+{"id": "utt-176", "text": "Investigate why billing portal failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-183", "text": "Reconcile conflicting billing adjustments on auto policy over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-089", "text": "Sync my recent call disposition to regional support CRM", "intent": "crm_lookup"}
+{"id": "utt-156", "text": "Investigate why billing portal failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-179", "text": "Evaluate root cause of intermittent packet loss affecting regional support", "intent": "complex_dispute"}
+{"id": "utt-195", "text": "My claim for KYC verification was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-209", "text": "Put me through to a human agent for regional support", "intent": "human_escalation"}
+{"id": "utt-019", "text": "Is regional support available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-010", "text": "What are your customer support hours for cloud telephony?", "intent": "faq_deterministic"}
+{"id": "utt-185", "text": "My claim for KYC verification was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-125", "text": "Explain the deductible and coverage rules for KYC verification", "intent": "rag_policy_qa"}
+{"id": "utt-247", "text": "I want to speak with a senior manager about omnibus contract immediately", "intent": "human_escalation"}
+{"id": "utt-165", "text": "My claim for KYC verification was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-042", "text": "Where can I find the office address for enterprise SIP trunk?", "intent": "faq_deterministic"}
+{"id": "utt-206", "text": "Transfer this call to a live specialist for billing portal", "intent": "human_escalation"}
+{"id": "utt-131", "text": "What compliance documents are required for health insurance?", "intent": "rag_policy_qa"}
+{"id": "utt-203", "text": "Escalate my call to a live representative for auto policy", "intent": "human_escalation"}
+{"id": "utt-243", "text": "Escalate my call to a live representative for auto policy", "intent": "human_escalation"}
+{"id": "utt-155", "text": "My claim for KYC verification was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-073", "text": "Verify my assigned account manager for auto policy", "intent": "crm_lookup"}
+{"id": "utt-114", "text": "How does data residency apply to merchant onboarding?", "intent": "rag_policy_qa"}
+{"id": "utt-087", "text": "Look up my latest invoice and payment date for omnibus contract", "intent": "crm_lookup"}
+{"id": "utt-126", "text": "What compliance documents are required for billing portal?", "intent": "rag_policy_qa"}
+{"id": "utt-134", "text": "How does data residency apply to merchant onboarding?", "intent": "rag_policy_qa"}
+{"id": "utt-189", "text": "Evaluate root cause of intermittent packet loss affecting regional support", "intent": "complex_dispute"}
+{"id": "utt-215", "text": "Connect me to a human supervisor regarding KYC verification right now", "intent": "human_escalation"}
+{"id": "utt-020", "text": "What are your customer support hours for cloud telephony?", "intent": "faq_deterministic"}
+{"id": "utt-062", "text": "Look up my latest invoice and payment date for enterprise SIP trunk", "intent": "crm_lookup"}
+{"id": "utt-198", "text": "Reconcile conflicting billing adjustments on claims processing over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-063", "text": "Verify my assigned account manager for auto policy", "intent": "crm_lookup"}
+{"id": "utt-076", "text": "Update my callback phone number on billing portal account", "intent": "crm_lookup"}
+{"id": "utt-092", "text": "Look up my latest invoice and payment date for enterprise SIP trunk", "intent": "crm_lookup"}
+{"id": "utt-116", "text": "What compliance documents are required for billing portal?", "intent": "rag_policy_qa"}
+{"id": "utt-214", "text": "Put me through to a human agent for merchant onboarding", "intent": "human_escalation"}
+{"id": "utt-119", "text": "How does data residency apply to regional support?", "intent": "rag_policy_qa"}
+{"id": "utt-080", "text": "Check the status of my open ticket regarding cloud telephony", "intent": "crm_lookup"}
+{"id": "utt-109", "text": "How does data residency apply to regional support?", "intent": "rag_policy_qa"}
+{"id": "utt-136", "text": "What compliance documents are required for billing portal?", "intent": "rag_policy_qa"}
+{"id": "utt-199", "text": "Evaluate root cause of intermittent packet loss affecting regional support", "intent": "complex_dispute"}
+{"id": "utt-127", "text": "Does our enterprise SLA cover omnibus contract downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-052", "text": "Look up my latest invoice and payment date for enterprise SIP trunk", "intent": "crm_lookup"}
+{"id": "utt-158", "text": "Reconcile conflicting billing adjustments on claims processing over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-216", "text": "Transfer this call to a live specialist for billing portal", "intent": "human_escalation"}
+{"id": "utt-222", "text": "I want to speak with a senior manager about enterprise SIP trunk immediately", "intent": "human_escalation"}
+{"id": "utt-016", "text": "How do I reset my PIN for billing portal?", "intent": "faq_deterministic"}
+{"id": "utt-182", "text": "Compare regulatory liability clauses for enterprise SIP trunk under EU AI Act and DPDPA", "intent": "complex_dispute"}
+{"id": "utt-140", "text": "Explain the deductible and coverage rules for cloud telephony", "intent": "rag_policy_qa"}
+{"id": "utt-240", "text": "Connect me to a human supervisor regarding cloud telephony right now", "intent": "human_escalation"}
+{"id": "utt-095", "text": "Check the status of my open ticket regarding KYC verification", "intent": "crm_lookup"}
+{"id": "utt-048", "text": "What is the toll-free helpline number for claims processing?", "intent": "faq_deterministic"}
+{"id": "utt-163", "text": "Reconcile conflicting billing adjustments on auto policy over the last three quarters", "intent": "complex_dispute"}
+{"id": "utt-202", "text": "I want to speak with a senior manager about enterprise SIP trunk immediately", "intent": "human_escalation"}
+{"id": "utt-148", "text": "Summarize the renewal terms in the claims processing policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-026", "text": "How do I reset my PIN for billing portal?", "intent": "faq_deterministic"}
+{"id": "utt-046", "text": "How do I reset my PIN for billing portal?", "intent": "faq_deterministic"}
+{"id": "utt-174", "text": "Evaluate root cause of intermittent packet loss affecting merchant onboarding", "intent": "complex_dispute"}
+{"id": "utt-143", "text": "Summarize the renewal terms in the auto policy policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-078", "text": "Verify my assigned account manager for claims processing", "intent": "crm_lookup"}
+{"id": "utt-146", "text": "What compliance documents are required for billing portal?", "intent": "rag_policy_qa"}
+{"id": "utt-030", "text": "What are your customer support hours for cloud telephony?", "intent": "faq_deterministic"}
+{"id": "utt-138", "text": "Summarize the renewal terms in the claims processing policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-036", "text": "How do I reset my PIN for billing portal?", "intent": "faq_deterministic"}
+{"id": "utt-230", "text": "Connect me to a human supervisor regarding cloud telephony right now", "intent": "human_escalation"}
+{"id": "utt-074", "text": "Sync my recent call disposition to merchant onboarding CRM", "intent": "crm_lookup"}
+{"id": "utt-034", "text": "Is merchant onboarding available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-142", "text": "Does our enterprise SLA cover enterprise SIP trunk downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-011", "text": "How do I reset my PIN for health insurance?", "intent": "faq_deterministic"}
+{"id": "utt-056", "text": "Update my callback phone number on billing portal account", "intent": "crm_lookup"}
+{"id": "utt-244", "text": "Put me through to a human agent for merchant onboarding", "intent": "human_escalation"}
+{"id": "utt-246", "text": "Transfer this call to a live specialist for billing portal", "intent": "human_escalation"}
+{"id": "utt-217", "text": "I want to speak with a senior manager about omnibus contract immediately", "intent": "human_escalation"}
+{"id": "utt-147", "text": "Does our enterprise SLA cover omnibus contract downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-224", "text": "Put me through to a human agent for merchant onboarding", "intent": "human_escalation"}
+{"id": "utt-238", "text": "Escalate my call to a live representative for claims processing", "intent": "human_escalation"}
+{"id": "utt-160", "text": "My claim for cloud telephony was denied twice and I need a multi-step appeal analysis", "intent": "complex_dispute"}
+{"id": "utt-161", "text": "Investigate why health insurance failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-057", "text": "Look up my latest invoice and payment date for omnibus contract", "intent": "crm_lookup"}
+{"id": "utt-031", "text": "How do I reset my PIN for health insurance?", "intent": "faq_deterministic"}
+{"id": "utt-144", "text": "How does data residency apply to merchant onboarding?", "intent": "rag_policy_qa"}
+{"id": "utt-211", "text": "Transfer this call to a live specialist for health insurance", "intent": "human_escalation"}
+{"id": "utt-015", "text": "What are your customer support hours for KYC verification?", "intent": "faq_deterministic"}
+{"id": "utt-108", "text": "Summarize the renewal terms in the claims processing policy guide", "intent": "rag_policy_qa"}
+{"id": "utt-141", "text": "What compliance documents are required for health insurance?", "intent": "rag_policy_qa"}
+{"id": "utt-023", "text": "What is the toll-free helpline number for auto policy?", "intent": "faq_deterministic"}
+{"id": "utt-061", "text": "Update my callback phone number on health insurance account", "intent": "crm_lookup"}
+{"id": "utt-017", "text": "Where can I find the office address for omnibus contract?", "intent": "faq_deterministic"}
+{"id": "utt-107", "text": "Does our enterprise SLA cover omnibus contract downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-111", "text": "What compliance documents are required for health insurance?", "intent": "rag_policy_qa"}
+{"id": "utt-022", "text": "Where can I find the office address for enterprise SIP trunk?", "intent": "faq_deterministic"}
+{"id": "utt-009", "text": "Is regional support available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-054", "text": "Sync my recent call disposition to merchant onboarding CRM", "intent": "crm_lookup"}
+{"id": "utt-129", "text": "How does data residency apply to regional support?", "intent": "rag_policy_qa"}
+{"id": "utt-232", "text": "I want to speak with a senior manager about enterprise SIP trunk immediately", "intent": "human_escalation"}
+{"id": "utt-014", "text": "Is merchant onboarding available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-149", "text": "How does data residency apply to regional support?", "intent": "rag_policy_qa"}
+{"id": "utt-093", "text": "Verify my assigned account manager for auto policy", "intent": "crm_lookup"}
+{"id": "utt-024", "text": "Is merchant onboarding available on weekends?", "intent": "faq_deterministic"}
+{"id": "utt-137", "text": "Does our enterprise SLA cover omnibus contract downtime?", "intent": "rag_policy_qa"}
+{"id": "utt-210", "text": "Connect me to a human supervisor regarding cloud telephony right now", "intent": "human_escalation"}
+{"id": "utt-018", "text": "What is the toll-free helpline number for claims processing?", "intent": "faq_deterministic"}
+{"id": "utt-012", "text": "Where can I find the office address for enterprise SIP trunk?", "intent": "faq_deterministic"}
+{"id": "utt-166", "text": "Investigate why billing portal failover caused SLA breaches across two regions", "intent": "complex_dispute"}
+{"id": "utt-101", "text": "What compliance documents are required for health insurance?", "intent": "rag_policy_qa"}
+{"id": "utt-038", "text": "What is the toll-free helpline number for claims processing?", "intent": "faq_deterministic"}
+{"id": "utt-242", "text": "I want to speak with a senior manager about enterprise SIP trunk immediately", "intent": "human_escalation"}
+{"id": "utt-082", "text": "Look up my latest invoice and payment date for enterprise SIP trunk", "intent": "crm_lookup"}
