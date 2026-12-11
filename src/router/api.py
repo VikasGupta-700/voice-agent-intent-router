@@ -2,6 +2,9 @@
 
 from __future__ import annotations
 
+import time
+from typing import List
+
 from fastapi import FastAPI
 from pydantic import BaseModel, Field
 
@@ -47,6 +50,16 @@ class RouteResponse(BaseModel):
     confidence: float
     escalated_by_fallback: bool
     estimated_cost_usd_per_1k: float
+    latency_ms: float
+
+
+class BatchRouteRequest(BaseModel):
+    turns: List[RouteRequest] = Field(..., min_length=1, max_length=100)
+
+
+class BatchRouteResponse(BaseModel):
+    results: List[RouteResponse]
+    total_latency_ms: float
 
 
 @app.get("/health")
@@ -56,7 +69,9 @@ def health() -> dict:
 
 @app.post("/v1/route", response_model=RouteResponse)
 def route_turn(req: RouteRequest) -> RouteResponse:
+    t0 = time.perf_counter()
     dec = router_model.route(req.transcript_turn)
+    latency_ms = round((time.perf_counter() - t0) * 1000.0, 3)
     return RouteResponse(
         call_id=req.call_id,
         intent=dec.intent,
@@ -64,4 +79,13 @@ def route_turn(req: RouteRequest) -> RouteResponse:
         confidence=dec.confidence,
         escalated_by_fallback=dec.escalated_by_fallback,
         estimated_cost_usd_per_1k=dec.estimated_cost_usd_per_1k,
+        latency_ms=latency_ms,
     )
+
+
+@app.post("/v1/route/batch", response_model=BatchRouteResponse)
+def route_batch(req: BatchRouteRequest) -> BatchRouteResponse:
+    t0 = time.perf_counter()
+    results = [route_turn(turn) for turn in req.turns]
+    total_ms = round((time.perf_counter() - t0) * 1000.0, 3)
+    return BatchRouteResponse(results=results, total_latency_ms=total_ms)
