@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
+import json
 import math
 import re
 from collections import Counter
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Dict, List, Sequence
 
 import numpy as np
@@ -120,3 +122,33 @@ class VoiceIntentRouter:
             escalated_by_fallback=escalated,
             estimated_cost_usd_per_1k=cost,
         )
+
+    def save(self, directory: Path) -> None:
+        """Persist trained router weights, vocabulary, and config to disk."""
+        assert self.W is not None and self.b is not None and self.idf is not None
+        directory.mkdir(parents=True, exist_ok=True)
+        np.savez(str(directory / "weights.npz"), W=self.W, b=self.b, idf=self.idf)
+        (directory / "metadata.json").write_text(
+            json.dumps(
+                {
+                    "confidence_threshold": self.confidence_threshold,
+                    "classes": self.classes,
+                    "vocab": self.vocab,
+                },
+                indent=2,
+            ),
+            encoding="utf-8",
+        )
+
+    @classmethod
+    def load(cls, directory: Path) -> VoiceIntentRouter:
+        """Load a serialized VoiceIntentRouter from disk."""
+        meta = json.loads((directory / "metadata.json").read_text(encoding="utf-8"))
+        arrays = np.load(str(directory / "weights.npz"))
+        router = cls(confidence_threshold=float(meta["confidence_threshold"]))
+        router.classes = list(meta["classes"])
+        router.vocab = {str(k): int(v) for k, v in meta["vocab"].items()}
+        router.W = arrays["W"]
+        router.b = arrays["b"]
+        router.idf = arrays["idf"]
+        return router
