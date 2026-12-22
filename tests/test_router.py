@@ -10,7 +10,8 @@ from fastapi.testclient import TestClient
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from router.api import app  # noqa: E402
+from router.api import app, router_model  # noqa: E402
+from router.model import VoiceIntentRouter  # noqa: E402
 
 client = TestClient(app)
 
@@ -59,3 +60,13 @@ def test_batch_route_endpoint() -> None:
     assert len(body["results"]) == 2
     assert body["results"][0]["intent"] == "faq_deterministic"
     assert body["results"][1]["intent"] == "crm_lookup"
+
+
+def test_router_save_and_load_roundtrip(tmp_path: Path) -> None:
+    model_dir = tmp_path / "saved_router"
+    router_model.save(model_dir)
+    loaded = VoiceIntentRouter.load(model_dir)
+    dec_orig = router_model.route("Connect me to a human supervisor right now")
+    dec_loaded = loaded.route("Connect me to a human supervisor right now")
+    assert dec_loaded.intent == dec_orig.intent
+    assert dec_loaded.confidence == dec_orig.confidence
